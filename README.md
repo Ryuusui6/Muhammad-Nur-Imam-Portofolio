@@ -62,12 +62,6 @@ menggunakan Google Analytics dan Google Search Console.
 
 ---
 
-## 📄 Full Portfolio (PDF)
-
-📥 **[Download Full Portfolio – PDF](./Portfolio_Muhammad_Nur_Imam_Website_SEO_Rapih.pdf)**
-
----
-
 ## 📫 Contact
 
 - Email: mnimam61299@gmail.com  
