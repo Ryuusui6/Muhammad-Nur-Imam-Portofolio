@@ -1,68 +1,65 @@
-# 👋 Muhammad Nur Imam — Website & SEO Portfolio
+# Muhammad Nur Imam
 
-Website Specialist / WordPress Administrator / SEO Support  
-📍 Tangerang, Indonesia  
+**Website Management · WordPress · SEO · AI & Software Development**
 
----
+Tangerang, Indonesia
 
-## 🔎 About Me
+I work across website operations, content publishing, SEO, and software development. My interests include applied AI, data science, machine learning, and building practical digital tools.
 
-Saya berpengalaman dalam pengelolaan dan pengembangan website berbasis WordPress, 
-mulai dari tahap perencanaan, setup, hingga website siap online (go-live). 
-Fokus utama saya adalah memastikan website stabil, responsif, mobile-friendly, 
-serta teroptimasi secara SEO on-page.
+## Professional Focus
 
-Saya terbiasa bekerja secara terstruktur, detail, dan berbasis data 
-menggunakan Google Analytics dan Google Search Console.
+- WordPress website setup, administration, and maintenance
+- Website structure, responsive presentation, and content operations
+- On-page SEO and basic technical SEO
+- Search performance monitoring with Google Analytics 4 and Google Search Console
+- Python development and applied AI exploration
 
----
+## Skills & Tools
 
-## 🛠 Skills & Tools
+| Area | Tools / Practices |
+|---|---|
+| Website | WordPress, Elementor |
+| SEO | On-page SEO, metadata, headings, image alt text, internal linking |
+| Analytics | Google Analytics 4, Google Search Console |
+| Development | Python, Git, software prototyping |
+| Research interests | AI, machine learning, data science |
 
-- WordPress Website Management  
-- Elementor Page Builder  
-- SEO On-page (title, meta description, heading, alt image, internal link)  
-- Basic Technical SEO  
-- Website Maintenance & Troubleshooting  
-- Google Analytics (GA4)  
-- Google Search Console  
+## Selected Work
 
----
+### Rayantara
 
-## 📌 Selected Projects
-
-### 🌐 Rayantara.com
 **Role:** Founder / Website Manager / SEO & WordPress Administrator  
-**Period:** August 2025 – Present  
+**Period:** August 2025 – Present
 
-**Highlights:**
-- Setup WordPress website from scratch until go-live
-- Website structure (menu, category, internal linking)
-- Content management & publishing
-- SEO on-page optimization
-- Routine maintenance & performance monitoring
-- Mobile & responsive optimization
+- Set up and manage a WordPress-based publication.
+- Maintain website structure, categories, navigation, and internal links.
+- Support content management and publishing.
+- Apply on-page SEO practices and monitor website performance.
+- Maintain responsive presentation and routine website operations.
 
-🔗 https://rayantara.com
+Website: [rayantara.com](https://rayantara.com)
 
----
+### PortalBersama
 
-### 📰 PortalBersama.com
 **Role:** Website Management & Editorial Support  
-**Period:** April 2023 – February 2025  
+**Period:** April 2023 – February 2025
 
-**Highlights:**
-- Article publishing & content updates
-- Content formatting (heading, image, readability)
-- Basic technical troubleshooting
-- Maintaining content structure consistency
-- Coordination with editorial team
+- Published articles and maintained website content.
+- Formatted content for readability and consistency.
+- Supported basic technical troubleshooting.
+- Coordinated content updates with the editorial team.
 
-🔗 https://portalbersama.com
+Website: [portalbersama.com](https://portalbersama.com)
+
+## Portfolio Document
+
+A detailed website and SEO portfolio is available in [Portfolio_Muhammad_Nur_Imam_Website_SEO_Rapih.pdf](Portfolio_Muhammad_Nur_Imam_Website_SEO_Rapih.pdf).
+
+## Contact
+
+- Email: mnimam61299@gmail.com
+- LinkedIn: [Muhammad Nur Imam](https://linkedin.com/in/muhammad-nur-imam-5b933529a/)
 
 ---
 
-## 📫 Contact
-
-- Email: mnimam61299@gmail.com  
-- LinkedIn: https://linkedin.com/in/muhammad-nur-imam-5b933529a/
+*This portfolio is maintained as a summary of selected professional work and technical interests.*
